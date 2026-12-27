@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://leglord.github.io/avionika-sea-protocol/sitemap.xml
